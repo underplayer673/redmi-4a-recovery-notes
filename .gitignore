@@ -1,0 +1,10 @@
+# This repo is documentation-first. Do not publish ROMs, drivers, flash tools,
+# proprietary binaries, local logs, or device dumps.
+*
+
+!.gitignore
+!README.md
+!DOWNLOADS.md
+!scripts/
+!scripts/**
+
